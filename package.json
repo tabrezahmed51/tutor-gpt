@@ -92,7 +92,7 @@
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-react": "^7.37.4",
     "globals": "^15.15.0",
-    "postcss": "8.5.24",
+    "postcss": "8.5.25",
     "prettier": "^3.5.1",
     "prettier-plugin-tailwindcss": "^0.6.11",
     "supabase": "^2.12.1",
